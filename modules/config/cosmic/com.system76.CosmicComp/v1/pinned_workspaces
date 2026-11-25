@@ -1,0 +1,182 @@
+[
+    (
+        output: (
+            name: "eDP-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("1"),
+        name: Some("1"),
+    ),
+    (
+        output: (
+            name: "eDP-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("2"),
+        name: Some("2"),
+    ),
+    (
+        output: (
+            name: "eDP-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("3"),
+        name: Some("3"),
+    ),
+    (
+        output: (
+            name: "eDP-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("4"),
+        name: Some("4"),
+    ),
+    (
+        output: (
+            name: "eDP-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("5"),
+        name: Some("5"),
+    ),
+    (
+        output: (
+            name: "eDP-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("6"),
+        name: Some("6"),
+    ),
+    (
+        output: (
+            name: "eDP-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("7"),
+        name: Some("7"),
+    ),
+    (
+        output: (
+            name: "eDP-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("8"),
+        name: Some("8"),
+    ),
+    (
+        output: (
+            name: "eDP-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("9"),
+        name: Some("9"),
+    ),
+    (
+        output: (
+            name: "eDP-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("10"),
+        name: Some("10"),
+    ),
+    (
+        output: (
+            name: "HDMI-A-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("11"),
+        name: Some("1"),
+    ),
+    (
+        output: (
+            name: "HDMI-A-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("12"),
+        name: Some("2"),
+    ),
+    (
+        output: (
+            name: "HDMI-A-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("13"),
+        name: Some("3"),
+    ),
+    (
+        output: (
+            name: "HDMI-A-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("14"),
+        name: Some("4"),
+    ),
+    (
+        output: (
+            name: "HDMI-A-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("15"),
+        name: Some("5"),
+    ),
+    (
+        output: (
+            name: "HDMI-A-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("16"),
+        name: Some("6"),
+    ),
+    (
+        output: (
+            name: "HDMI-A-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("17"),
+        name: Some("7"),
+    ),
+    (
+        output: (
+            name: "HDMI-A-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("18"),
+        name: Some("8"),
+    ),
+    (
+        output: (
+            name: "HDMI-A-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("19"),
+        name: Some("9"),
+    ),
+    (
+        output: (
+            name: "HDMI-A-1",
+            edid: None,
+        ),
+        tiling_enabled: true,
+        id: Some("20"),
+        name: Some("10"),
+    ),
+]

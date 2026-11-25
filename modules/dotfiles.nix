@@ -104,6 +104,15 @@
       force = true;
     };
 
+    # COSMIC DE rice (session enabled in modules/cosmic.nix) — the entire
+    # ~/.config/cosmic tree (comp, panels, applets, theme dark/light+builder,
+    # wallpaper, shortcuts, idle) deployed recursively from modules/config/cosmic
+    ".config/cosmic" = {
+      source = ./config/cosmic;
+      recursive = true;
+      force = true;
+    };
+
     ".config/mimeapps.list" = {
       source = ./config/mimeapps.list;
       force = true;
@@ -239,12 +248,15 @@
       executable = true;
       force = true;
     };
-
     ".local/bin/pc-mount" = {
-      source = ./config/scripts/pc-mount;
-      executable = true;
-      force = true;
-    };
-
-  };
-}
+          source = ./config/scripts/pc-mount;
+          executable = true;
+          force = true;
+        };
+    
+      };
+    
+      imports = [
+        ./hyprlock.nix
+      ];
+    }
