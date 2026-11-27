@@ -2,6 +2,16 @@
 
 let
   spicePkgs = inputs.spicetify-nix.legacyPackages.${pkgs.system};
+  
+  kari-bin = pkgs.fetchurl {
+    url = "https://github.com/Dhairya3391/kari/releases/latest/download/kari-linux-amd64";
+    hash = "sha256-vYnWiqf3eV939eZM4ogEZwWlcWgbnKZtaK5MVzcCKpk=";
+    executable = true;
+  };
+
+  kari = pkgs.writeShellScriptBin "kari" ''
+    exec ${pkgs.steam-run}/bin/steam-run "${kari-bin}" "$@"
+  '';
 in
 {
   imports = [
@@ -13,6 +23,11 @@ in
   home.homeDirectory = "/home/salahuddin";
 
   home.packages = with pkgs; [
+    kari
+    
+    wl-clip-persist
+    yt-dlg
+    aria2
     discord
     swaynotificationcenter
     hyprpicker
@@ -36,6 +51,7 @@ in
     fetch
     rust-analyzer
     cargo
+    micro
     rustc
     wl-clipboard
     cliphist
@@ -50,6 +66,9 @@ in
     librewolf-bin-unwrapped
     unzip
     luarocks
+    swaybg
+    xwayland-satellite
+    polkit_gnome 
     jq
     gnumake
     nodejs
@@ -64,12 +83,12 @@ in
     eza
     rofi
     tmux
-    bat
     appimage-run
     steam-run
     grim
     slurp
     wf-recorder
+    glow
     brightnessctl
     playerctl
     wlogout

@@ -10,6 +10,7 @@
     ./modules/desktop.nix
     ./modules/sddm.nix
     ./modules/cosmic.nix
+    ./modules/niri.nix
     ./modules/input-devices.nix
     ./modules/virtualisation.nix
     ./modules/users.nix

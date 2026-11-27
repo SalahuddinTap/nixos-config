@@ -4,7 +4,7 @@
 # Safe: never fails the boot unit.
 set -uo pipefail
 
-SELF_DIR="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+SELF_DIR="$(cd "$(dirname "$0")" && pwd)"
 # shellcheck source=../fan-lib.sh
 source "$SELF_DIR/../fan-lib.sh"
 

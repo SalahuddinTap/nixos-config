@@ -14,7 +14,10 @@
       source = ./config/hypr/hyprpaper.conf;
       force = true;
     };
-
+    ".config/niri/config.kdl" = {
+      source = ./config/niri/config.kdl;
+      force = true;
+    }; 
     ".config/kitty/kitty.conf" = {
       source = ./config/kitty/kitty.conf;
       force = true;

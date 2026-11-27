@@ -46,6 +46,7 @@
 
   # ZRAM swap
   zramSwap.enable = true;
+  security.pam.services.swaylock = {};
 
   # Switchable CPU power profiles (power-saver / balanced / performance) via
   # `powerprofilesctl set <profile>` — driven from ~/.local/bin/power-menu.sh.

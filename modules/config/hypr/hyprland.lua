@@ -51,7 +51,7 @@ local menu        = "rofi -show drun"
 --
  hl.on("hyprland.start", function ()
    hl.exec_cmd("hyprpaper")
-   hl.exec_cmd('quickshell -c "$HOME/.config/quickshell"')  -- repo-managed shell (bars/, osd, notifications, launcher); switch bars with bar-switch.sh
+   hl.exec_cmd("$HOME/.local/bin/bar-switch tripathi")
    hl.exec_cmd("wl-paste --type text --watch cliphist store")
    hl.exec_cmd("wl-paste --type image --watch cliphist store")
    hl.exec_cmd("hyprsunset -t 2500&")

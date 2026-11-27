@@ -4,7 +4,7 @@
     "materialIconFont": "Material Design Icons"
   },
   "paths": {
-    "pywalColors": "~/.cache/wal/colors.json",
+    "pywalColors": "~/.config/quickshell/nord-colors.json",
     "screenshotsDir": "~/Pictures/Screenshots"
   },
   "osd": {

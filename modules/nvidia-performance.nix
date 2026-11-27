@@ -7,6 +7,16 @@
     nvidiaSettings = true;
     package = pkgs.linuxPackages_cachyos.nvidiaPackages.stable;
 
+    # Optimus: Intel primary, NVIDIA on-demand (PRIME offload)
+    prime = {
+      offload = {
+        enable = true;
+        enableOffloadCmd = true;
+      };
+      nvidiaBusId = "PCI:1@0:0:0";
+      intelBusId = "PCI:0@0:2:0";
+    };
+
     # Kernel module parameters (require NVreg_ prefix)
     moduleParams = {
       nvidia = {
@@ -24,9 +34,17 @@
     };
   };
 
+  hardware.graphics = {
+    enable = true;
+    enable32Bit = true;
+  };
+
   # Vulkan ICD priority
   environment.variables = {
     VK_ICD_FILENAMES = "/run/opengl-driver/share/vulkan/icd.d/nvidia_icd.json";
     __GL_THREADED_OPTIMIZATIONS = "1";
   };
+
+  # gamemode for Steam launch options (gamemoderun)
+  environment.systemPackages = [ pkgs.gamemode ];
 }

@@ -1,0 +1,9 @@
+spawn-at-startup "swaybg" "-i" "/home/salahuddin/wallpaper/wallpaper.jpg" "-m" "fill"
+binds {
+    Mod+T { spawn "kitty"; }
+    Mod+D { spawn "rofi" "-show" "drun"; }
+    Mod+Q { close-window; }
+    Mod+Shift+E { quit; }
+    Mod+Left  { focus-column-left; }
+    Mod+Right { focus-column-right; }
+}
