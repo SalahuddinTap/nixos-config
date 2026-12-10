@@ -12,19 +12,4 @@
     shell = pkgs.fish;
     ignoreShellProgramCheck = true;
   };
-
-  users.users.haku = {
-    isNormalUser = true;
-    initialPassword = "haku";
-    extraGroups = [ "networkmanager" "video" "audio" ];
-    packages = with pkgs; [
-      waybar
-      swaybg
-      cava
-      alacritty
-      fuzzel
-      git
-      swaynotificationcenter
-    ];
-  };
 }

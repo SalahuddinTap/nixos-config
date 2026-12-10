@@ -5,8 +5,7 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 
     nyx = {
-      url = "github:chaotic-cx/nyx";
-      inputs.nixpkgs.follows = "nixpkgs";
+      url = "github:chaotic-cx/nyx/nyxpkgs-unstable";
     };
 
     home-manager = {
