@@ -1,0 +1,21 @@
+{
+  "colorscheme": "simple",
+  "truecolor": "on",
+  "tabstospaces": true,
+  "tabsize": 4,
+  "cursorline": true,
+  "ruler": true,
+  "scrollbar": true,
+  "hltrailingws": true,
+  "hlsearch": true,
+  "autosave": 8,
+  "statusline": true,
+  "keymenu": true,
+  "syntax": true,
+  "autoindent": true,
+  "filemanager.showdotfiles": true,
+  "filemanager.showignored": true,
+  "filemanager.foldersfirst": true,
+  "filemanager.compressparent": true,
+  "filemanager.openonstart": false
+}

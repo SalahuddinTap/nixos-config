@@ -1,8 +1,7 @@
-{ pkgs, inputs, ... }:
-
+{ pkgs, inputs, lib, ... }:
 let
   spicePkgs = inputs.spicetify-nix.legacyPackages.${pkgs.system};
-  
+
   kari-bin = pkgs.fetchurl {
     url = "https://github.com/Dhairya3391/kari/releases/latest/download/kari-linux-amd64";
     hash = "sha256-vYnWiqf3eV939eZM4ogEZwWlcWgbnKZtaK5MVzcCKpk=";
@@ -24,16 +23,19 @@ in
 
   home.packages = with pkgs; [
     kari
-    
     wl-clip-persist
     yt-dlg
+    cmake
+    (lib.hiPrio gdb)
     aria2
     discord
+    ghostty
     swaynotificationcenter
     hyprpicker
     zoxide
     vesktop
     starship
+    prismlauncher
     fish
     nerd-fonts.jetbrains-mono
     nerd-fonts.iosevka
@@ -68,7 +70,7 @@ in
     luarocks
     swaybg
     xwayland-satellite
-    polkit_gnome 
+    polkit_gnome
     jq
     gnumake
     nodejs
@@ -89,7 +91,20 @@ in
     slurp
     wf-recorder
     glow
+    gammastep
     brightnessctl
+    ninja
+    clang-tools
+    gdb
+    clippy
+    rustfmt
+    nixfmt
+    python3
+    pyright
+    ruff
+    uv
+    lua
+    lua-language-server
     playerctl
     wlogout
     libnotify
@@ -141,6 +156,7 @@ in
   programs.spicetify = {
     enable = true;
     enabledExtensions = [ spicePkgs.extensions.adblockify ];
+    enabledCustomApps = [ spicePkgs.apps.marketplace ];
     # Sleek with the VantaBlack color scheme
     theme = spicePkgs.themes.sleek;
     colorScheme = "VantaBlack";

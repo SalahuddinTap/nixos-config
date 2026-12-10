@@ -57,6 +57,20 @@
       force = true;
     };
 
+    # micro editor — colorscheme "simple" keeps terminal-native colors;
+    # syntax highlighting stays on. CtrlT toggles the file tree (filemanager
+    # plugin). Plugin dir ~/.config/micro/plug is NOT managed here (it holds
+    # downloaded third-party code); reinstall plugins manually on a new machine:
+    #   micro -plugin install filemanager
+    ".config/micro/settings.json" = {
+      source = ./config/micro/settings.json;
+      force = true;
+    };
+    ".config/micro/bindings.json" = {
+      source = ./config/micro/bindings.json;
+      force = true;
+    };
+
     # Hand-managed configs captured into the repo
     ".gitconfig" = {
       source = ./config/gitconfig;

@@ -1,13 +1,10 @@
 Some(([
-    "com.system76.CosmicAppletWorkspaces",
-    "com.system76.CosmicAppletTime",
+	//"io.github.crocodile.cosmic-ext-applet-workspace-icons",
+	//"com.system76.CosmicAppletTime",
     "io.github.DrakRosmann.CosmicExtAppletDynamicIsland",
+    "com.system76.CosmicAppletTime",
     "com.system76.CosmicAppletStatusArea",
+    "io.github.danielhanzs.CosmicExtAppletOrbit", 
 ], [
-    "com.system76.CosmicAppletNotifications",
-    "com.system76.CosmicAppletAudio",
-    "com.system76.CosmicAppletNetwork",
-    "com.system76.CosmicAppletBluetooth",
-    "com.system76.CosmicAppletBattery",
-    "com.system76.CosmicAppletPower",
+
 ]))

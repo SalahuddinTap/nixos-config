@@ -1,0 +1,6 @@
+{
+  "CtrlT": "filemanager.toggle_tree",
+  "CtrlW": "NextSplit",
+  "CtrlS": "Save",
+  "Alt-/": "Comment"
+}
