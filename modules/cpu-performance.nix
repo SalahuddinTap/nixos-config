@@ -14,7 +14,7 @@
   systemd.services.power-profile-performance = {
     description = "Set power profile to performance";
     after = [ "power-profiles-daemon.service" ];
-    wantedBy = [ "multi-user.target" ];
+    wantedBy = [ "graphical.target" ];
     serviceConfig = {
       Type = "oneshot";
       RemainAfterExit = true;

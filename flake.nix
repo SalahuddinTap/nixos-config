@@ -4,6 +4,10 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 
+    handy = {
+      url = "github:cjpais/Handy";
+    };
+
     nyx = {
       url = "github:chaotic-cx/nyx/nyxpkgs-unstable";
     };

@@ -16,6 +16,7 @@ in
   imports = [
     ./modules/dotfiles.nix
     inputs.spicetify-nix.homeManagerModules.default
+    inputs.handy.homeManagerModules.default
   ];
 
   home.username = "salahuddin";
@@ -130,9 +131,8 @@ in
   # NVML (GPU monitoring) + CUDA paths — the nvidia driver provides
   # libnvidia-ml.so at runtime via /run/opengl-driver/lib on NixOS.
   programs.fish.shellInit = ''
-    set -gx C_INCLUDE_PATH "${pkgs.linuxPackages_cachyos.nvidiaPackages.stable}/include" "${pkgs.cudatoolkit}/include" $C_INCLUDE_PATH
-    set -gx LIBRARY_PATH "/run/opengl/driver/lib" "${pkgs.cudatoolkit}/lib" $LIBRARY_PATH
-    set -gx LD_LIBRARY_PATH "/run/opengl/driver/lib" $LD_LIBRARY_PATH
+    set -gx C_INCLUDE_PATH "${lib.getDev pkgs.ncurses}/include" $C_INCLUDE_PATH
+    set -gx LIBRARY_PATH "${lib.getLib pkgs.ncurses}/lib" $LIBRARY_PATH
     starship init fish | source
     fish_config theme choose snow-day
   '' ;
@@ -143,7 +143,7 @@ in
       ll = "eza -la";
       ff = "fastfetch";
       rebuild = "cd ~/projects/nixos-config && sudo nixos-rebuild switch --flake .#nixos";
-      rebuild-update = "cd ~/projects/nixos-config && nix flake update && sudo nixos-rebuild switch --flake .#nixos && sudo nix-collect-garbage --delete-older-than 7d && nix-store --optimise";
+      rebuild-update = "cd ~/projects/nixos-config && nix flake update && sudo nixos-rebuild switch --flake .#nixos && flatpak update -y && flatpak uninstall --unused -y && sudo nix-collect-garbage --delete-older-than 7d && nix-store --optimise";
       bar-island = "bar-switch.sh island";
       bar-wide = "bar-switch.sh widebar";
       bar-tripathi = "bar-switch.sh tripath";
@@ -151,6 +151,7 @@ in
   };
   fonts.fontconfig.enable = true;
   services.swaync.enable = true;
+  services.handy.enable = true;
 
   # Declarative Spicetify (spicetify-nix): theme and extensions applied on rebuild
   programs.spicetify = {
@@ -173,8 +174,7 @@ in
     NIXPKGS_QT6_QML_IMPORT_PATH = "${pkgs.qt6.qt5compat}/lib/qt-6/qml";
     # CUDA + NVML paths for compiling GPU programs (temp-converter etc.)
     C_INCLUDE_PATH = "${pkgs.linuxPackages_cachyos.nvidiaPackages.stable}/include:${pkgs.cudatoolkit}/include";
-    LIBRARY_PATH = "/run/opengl/driver/lib:${pkgs.cudatoolkit}/lib";
-    LD_LIBRARY_PATH = "/run/opengl/driver/lib";
+    LIBRARY_PATH = "/run/opengl-driver/lib:${pkgs.cudatoolkit}/lib";
   };
 
   # Keep in sync with system.stateVersion (modules/system.nix)
